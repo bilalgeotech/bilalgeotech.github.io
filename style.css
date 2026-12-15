@@ -124,3 +124,14 @@ address{font-style:normal;line-height:1.85}
 }
 @media(max-width:370px){.profiles{gap:.7rem}.profiles .primary{padding:.76rem .65rem}.profiles a{font-size:.875rem}.actions{gap:.9rem}.actions .primary{padding:.7rem}.department{font-size:1rem}.publication .kicker{letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.lab{margin-top:clamp(3rem,5.5vw,6rem)}
+.lab>p{margin:1.25rem 0 2rem;max-width:76ch}
+.lab-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.7rem,3vw,3rem)}
+.lab figure{margin:0}
+.lab figure>a{display:block;background:#eef4f4}
+.lab figure img{display:block;width:100%;height:auto;aspect-ratio:1.8;object-fit:cover}
+.lab figcaption{font-size:1.03rem;text-wrap:pretty}
+.lab h3{margin:1.3rem 0 .7rem}
+.lab figcaption>a:last-child{display:inline-block;margin-top:.65rem;font-size:.9rem}
+@media(max-width:760px){.lab-photos{grid-template-columns:1fr}.lab figure img{aspect-ratio:auto}}
