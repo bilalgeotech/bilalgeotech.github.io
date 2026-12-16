@@ -151,3 +151,6 @@ figcaption{font-size:.86rem;line-height:1.45;color:#5b6f77;margin-top:.55rem}
 .questions article,.questions article+article{padding:0;border:0}
 main .publication .kicker,main .campaigns .kicker,main .conferences .kicker{text-transform:none;letter-spacing:0;font-size:.95rem}
 @media(max-width:880px){.hero-grid{grid-template-columns:1fr}.hero .bio{max-width:40rem}}
+.event-photo{margin:1.1rem 0 0}
+.event-photo img{display:block;width:100%;max-width:40rem;height:auto}
+.lab figure img[src*="18see"]{object-position:50% 100%}
