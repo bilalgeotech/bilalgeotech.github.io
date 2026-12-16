@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohammad Bilal | IIT Roorkee</title>
+  <title>Mohammad Bilal | Debris flow research at IIT Roorkee</title>
+  <meta name="referrer" content="no-referrer">
   <meta name="description" content="Mohammad Bilal is a PhD scholar in the Department of Earthquake Engineering at IIT Roorkee. His research examines the motion, entrainment and deposition of debris flows.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/ridges.svg" type="image/svg+xml">
@@ -18,6 +19,30 @@
 #background dd+dd{margin-top:.9rem}
 #background dt{margin-bottom:1rem}
 @media(min-width:761px) and (max-width:980px){nav{gap:.85rem;font-size:.9rem}.brand{font-size:1.14rem;gap:.35rem}.brand img{width:2rem}}
+
+.fieldwork{margin-top:clamp(3rem,5.5vw,6rem)}
+.fieldwork .campaigns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.7rem,3vw,3rem);margin-top:2.1rem}
+.campaigns h3{font-size:clamp(1.38rem,1.9vw,1.78rem);line-height:1.35;margin:.55rem 0 .9rem}
+.campaigns p{max-width:56ch;text-wrap:pretty}
+.campaigns .kicker,.conferences .kicker{letter-spacing:.09em;font-size:.82rem}
+.jump-links{display:flex;align-items:flex-start;flex-wrap:wrap;gap:.65rem 1.3rem;font-size:1rem;margin-top:1.3rem}
+.jump-links a{display:inline-block;font-weight:700}
+.conferences{padding-top:clamp(3.2rem,5.5vw,5.75rem)}
+.conferences h3{font-size:clamp(1.24rem,1.55vw,1.5rem);margin:.65rem 0;line-height:1.42;letter-spacing:-.025em}
+.conferences article+article{border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1.6rem}
+.conferences .venue{font-size:1rem}
+#background dd+dd{margin-top:1.25rem}
+#background .role{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.1rem 1rem}
+#background .role time{font-size:.925rem;color:var(--teal);white-space:nowrap;font-variant-numeric:tabular-nums}
+#background .note{display:block;font-size:1rem;margin-top:.27rem;line-height:1.55}
+#background dl div,#conferences,#fieldwork{scroll-margin-top:1.85rem}
+#background details{border-top:1px solid var(--line);margin-top:1.55rem;padding-top:1.35rem}
+#background summary{cursor:pointer;font-size:1.08rem;font-weight:bold;color:var(--teal);padding-block:.45rem}
+#background summary:focus-visible{outline:3px solid #c37828;outline-offset:4px}
+#background details p{margin:.7rem 0 1rem;font-size:1rem}
+@media(min-width:761px){.section-index{position:sticky;top:calc(var(--bar) + 2.2rem);align-self:start}.section-index .jump-links{flex-direction:column}}
+@media(max-width:760px){.fieldwork .campaigns{grid-template-columns:1fr;gap:1.55rem;margin-top:1.75rem}.campaigns article+article{border-top:1px solid var(--line);padding-top:1.55rem}.campaigns p{font-size:1.02rem}.conferences{gap:.7rem}.conferences .kicker{letter-spacing:.06em}.jump-links{gap:.6rem 1.1rem}.jump-links a{padding-block:.24rem}.conferences h2{font-size:1.85rem}}
+@media print{.section-index{position:static}header,.jump-links{display:none}article,dd,figure{break-inside:avoid}}
 </style></head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -41,7 +66,7 @@
         <div class="kicker">PhD Scholar <span></span> IIT Roorkee</div>
         <h1 id="name">Mohammad Bilal</h1>
         <p class="department">Department of Earthquake Engineering</p>
-        <p class="bio">I study how debris flows move through mountain channels, pick up sediment and spread across valley floors. My research combines flume experiments, field observations and numerical modelling.</p>
+        <p class="bio">I study how erosion in mountain channels affects the distance debris flows travel and where they deposit sediment. I combine flume experiments at IIT Roorkee with field investigations in the Himalayas and numerical modelling.</p>
         <div class="profiles">
           <a href="mailto:mohammad_b@eq.iitr.ac.in" class="primary"><svg aria-hidden="true"><use href="#mail"/></svg>Email me</a>
           <a href="https://www.linkedin.com/in/mohammadbilal020/"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
@@ -61,7 +86,7 @@
           <article>
             <img src="assets/entrainment.svg" alt="" width="112" height="66">
             <h3>Bed entrainment</h3>
-            <p>When does a moving mixture of water and sediment erode the bed and incorporate more material?</p>
+            <p>How does the initial water content of a channel bed affect the onset of erosion as a debris flow passes?</p>
           </article>
           <article>
             <img src="assets/deposition.svg" alt="" width="112" height="66">
@@ -72,11 +97,11 @@
       </div>
       <div class="wrap lab" id="flume">
         <h2 class="ruled">Inside the ECG Lab</h2>
-        <p>I use the adjustable flume at IIT Roorkee to examine how changes in channel slope and bed material affect flow velocity, depth and the shape of the final deposit.</p>
+        <p>I developed a 6 m adjustable-slope flume at IIT Roorkee to study how debris flows interact with the channel bed. Fixed-bed tests provide a reference for experiments in which the flow can erode and entrain sediment.</p>
         <div class="lab-photos">
           <figure>
             <a href="assets/flume.png" aria-label="Open the full-size photograph of the debris flow flume"><img loading="lazy" src="assets/flume.png" width="828" height="460" alt="The inclined blue flume and elevated release tank at the ECG Lab, IIT Roorkee."></a>
-            <figcaption><h3>Debris flow flume</h3>The release tank feeds a 6 m channel. Transparent side panels allow high-speed cameras to record the moving mixture along the channel.<br><a href="https://sites.google.com/view/ecgl/facilities">Photo from ECG Lab facilities</a></figcaption>
+            <figcaption><h3>Debris flow flume</h3>Transparent side panels allow high-speed imaging of the flow. Load cells and pore pressure sensors record the response of the bed as the flow passes.<br><a href="https://sites.google.com/view/ecgl/facilities">Photo from ECG Lab facilities</a></figcaption>
           </figure>
           <figure>
             <a href="assets/workshop.jpg" aria-label="Open the full-size workshop photograph"><img loading="lazy" src="assets/workshop.jpg" width="1280" height="800" alt="Workshop participants gathered beside the transparent section of the inclined flume."></a>
@@ -84,23 +109,41 @@
           </figure>
         </div>
       </div>
+      <section class="wrap fieldwork" id="fieldwork" aria-labelledby="field-title">
+        <h2 class="ruled" id="field-title">Himalayan fieldwork</h2>
+        <div class="campaigns">
+          <article>
+            <div class="kicker"><time datetime="2024-07">July 2024</time><span></span>Himachal Pradesh</div>
+            <h3>Zanskar Range, Lahaul and Spiti</h3>
+            <p>In the cold, arid Trans-Himalaya, I mapped a debris flow path and its deposit. I measured channel slope, path length and deposit area in QGIS, then analysed sediment samples to determine the median grain size and fines content.</p>
+          </article>
+          <article>
+            <div class="kicker"><time datetime="2025-10">October 2025</time><span></span>Uttarakhand</div>
+            <h3>Dharali, Uttarkashi district</h3>
+            <p>I sampled sediment across the debris fan and at different depths to examine how grain size varied within the deposit. I compared pre-event and post-event elevation models to map surface changes and estimate the volume of deposition.</p>
+          </article>
+        </div>
+      </section>
     </section>
     <section id="methods" class="methods" aria-labelledby="methods-title">
       <div class="wrap split">
         <div>
           <h2 id="methods-title">Methods &amp; skills</h2>
           <p>My doctoral research is based at the <a href="https://sites.google.com/view/ecgl/people/current-team/mohammad-bilal">ECG Lab</a>, IIT Roorkee, under the supervision of <a href="https://iitr.ac.in/Departments/Earthquake%20Department/People/Faculty/100915.html">Prof. Ritesh Kumar</a>.</p>
+          <div class="jump-links"><a href="#flume">Laboratory facility</a><a href="#fieldwork">Field investigations</a></div>
         </div>
         <dl>
-          <div><dt>Physical modelling</dt><dd>I use a 6 m adjustable flume to study flow over different bed surfaces. Ultrasonic sensors record flow depth along the channel. I use particle image velocimetry to estimate velocities from high-speed video.</dd></div>
-          <div><dt>Terrain and sediment analysis</dt><dd>I process LiDAR point clouds in CloudCompare and map deposit thickness and extent in QGIS. Grain size analyses help me compare sediment at different sampling locations and depths.</dd></div>
+          <div><dt>Physical modelling</dt><dd>I vary bed material and initial saturation to investigate the onset of erosion. Ultrasonic sensors measure flow depth along the channel. I use particle image velocimetry to estimate velocity fields from high-speed video.</dd></div>
+          <div><dt>Terrain and sediment analysis</dt><dd>I process LiDAR point clouds in CloudCompare and extract deposit profiles in QGIS. In the laboratory, I use grain size distributions to classify the sediment and compare samples from different parts of a fan.</dd></div>
           <div><dt>Numerical modelling</dt><dd>I prepare terrain data in GRASS GIS and use r.avaflow to investigate how basal friction and entrainment affect runout and deposition. I use Python to compare model outputs with observations.</dd></div>
+          <div><dt>Geotechnical analysis</dt><dd>My earlier work included modelling the axial load test of a large-diameter pile in PLAXIS 2D and examining crack propagation in rock using discrete and finite element models.</dd></div>
         </dl>
       </div>
     </section>
     <section id="publications" aria-labelledby="publication-title">
       <div class="wrap split">
-        <div><h2 id="publication-title">Publications</h2><a class="textlink" href="https://orcid.org/0000-0002-5895-1496">ORCID profile</a></div>
+        <div class="section-index"><h2 id="publication-title">Publications</h2>
+          <div class="jump-links"><a href="https://orcid.org/0000-0002-5895-1496">ORCID profile</a><a href="#conferences">Conference contributions</a></div></div>
         <div><article class="publication">
           <div class="kicker">2025 <span></span> Review article <span></span> Open access</div>
           <h3><a href="https://doi.org/10.1186/s40677-025-00349-1">Physical modelling to map the rheological and morphological dynamics along with entrainment mechanics of debris flow: a comprehensive review of the state of the art</a></h3>
@@ -117,24 +160,84 @@
 <article class="publication other"><div class="kicker">2025 · Book chapter</div><h3><a href="https://doi.org/10.1007/978-981-96-3953-3_14">Applications of Nanomaterial and Nanotechnology in Geotechnical Engineering</a></h3><p>I. N. Ismail, S. Samanta, M. A. Raja, M. Daniyal, <strong>M. Bilal</strong> and M. Sheob</p><p><em>Applications of Nanomaterials in Civil and Environmental Engineering</em></p></article>
 <article class="publication other"><div class="kicker">2022 · Journal article</div><h3><a href="https://doi.org/10.15282/construction.v2i2.8746">Effect of Micro-Silica on Fresh and Hardened Properties of Self-Compacting Concrete Reinforced with Glass and Polyvinyl Alcohol Fibres</a></h3><p><strong>M. Bilal</strong>, K. Shahab, A. F. Hashmi and A. Umar</p><p><em>Construction</em>, 2(2)</p></article>
 <article class="publication other"><div class="kicker">2022 · Journal article</div><h3><a href="https://doi.org/10.15282/construction.v2i2.8710">Green Concrete: An Eco-Friendly Alternative to the OPC Concrete</a></h3><p>A. F. Hashmi, M. S. Khan, <strong>M. Bilal</strong>, M. Shariq and A. Baqi</p><p><em>Construction</em>, 2(2)</p></article>
-</div></div></section>
-<section id="background" class="methods" aria-labelledby="background-title">
-<div class="wrap split"><div><h2 id="background-title">Background</h2>
-<p>My work in geotechnical engineering has taken me from underground construction in Taipei to debris flow research at IIT Roorkee.</p>
-<p style="margin-top:1rem"><a class="textlink" href="https://orcid.org/0000-0002-5895-1496">ORCID iD 0000-0002-5895-1496</a></p></div>
-<dl>
-<div><dt>Education</dt>
-<dd><strong>PhD in Earthquake Engineering</strong> · 2023–present<br>Indian Institute of Technology Roorkee, India</dd>
-<dd><strong>MSc in Civil Engineering</strong> · 2017–2020<br>Politecnico di Milano, Italy<br>Specialisation in geotechnical engineering</dd>
-<dd><strong>Bachelor’s degree in Civil Engineering</strong><br>Zakir Husain College of Engineering and Technology, Aligarh Muslim University, India</dd></div>
-<div><dt>Teaching and professional experience</dt>
-<dd><strong>Assistant Professor (Guest Teacher)</strong> · 2021–2023<br>Civil Engineering Section, University Polytechnic, Aligarh Muslim University, India</dd>
-<dd><strong>Research Assistant</strong> · 2019–2020<br>Underground Constructions Laboratory, National Taiwan University of Science and Technology, Taiwan. I completed my master’s thesis here during a two-semester exchange.</dd>
-<dd><strong>Site Engineer</strong><br>Lohani Associates, India</dd></div>
-<div><dt>Professional memberships</dt>
-<dd>Life Member, Indian Geotechnical Society, since 2021<br>Associate Member, Institution of Engineers (India), Civil Engineering, since 2021</dd></div>
-<div><dt>Peer review</dt><dd>I have reviewed manuscripts for <em>Natural Hazards Review</em>, <em>Geotechnical and Geological Engineering</em>, <em>Geomechanics and Engineering</em> and the Geohazards and Georisks section of <em>Frontiers in Earth Science</em>.</dd></div>
-</dl></div></section></main>
+        </div>
+      </div>
+      <div class="wrap split conferences" id="conferences">
+        <div><h2>Conference contributions</h2><p>Accepted for presentation in 2026 with Ritesh Kumar.</p></div>
+        <div>
+          <article>
+            <div class="kicker"><time datetime="2026-11">November 2026</time><span></span>Faridabad</div>
+            <h3>Geotechnical Characterisation of a 2024 Debris Flow in the Zanskar Range of the Western Himalaya</h3>
+            <p class="venue">7th World Landslide Forum</p>
+          </article>
+          <article>
+            <div class="kicker"><time datetime="2026-06">June 2026</time><span></span>IIT Mandi</div>
+            <h3>Advancing Physical Modelling of Debris Flow Dynamics for Disaster Resilience in Mountainous Terrain</h3>
+            <p class="venue">International Conference on Climate and Disaster Resilient Himalayas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="background" class="methods" aria-labelledby="background-title">
+      <div class="wrap split">
+        <div class="section-index">
+          <h2 id="background-title">Background</h2>
+          <p>My research began with concrete and rock mechanics. I now study how mixtures of water and sediment move through steep channels.</p>
+          <div class="jump-links">
+            <a href="#education">Education</a>
+            <a href="#experience">Teaching and experience</a>
+            <a href="#scholarships">Scholarships</a>
+            <a href="#service">Academic service</a>
+          </div>
+        </div>
+        <div>
+          <dl>
+            <div id="education">
+              <dt>Education</dt>
+              <dd><span class="role"><strong>PhD candidate in Earthquake Engineering</strong><time datetime="2023-07">July 2023 – present</time></span>
+                Indian Institute of Technology Roorkee, India
+                <span class="note">Doctoral research on physics-based modelling of debris flow, supervised by Prof. Ritesh Kumar.</span></dd>
+              <dd><span class="role"><strong>MSc in Civil Engineering</strong><time datetime="2020">2017–2020</time></span>
+                Politecnico di Milano, Italy
+                <span class="note">I specialised in geotechnical engineering. My thesis examined the distribution and propagation of cracks in natural and artificial rocks.</span></dd>
+              <dd><span class="role"><strong>BTech in Civil Engineering</strong><time datetime="2016">2016</time></span>
+                Zakir Husain College of Engineering and Technology, Aligarh Muslim University, India
+                <span class="note">My thesis examined how microsilica, fly ash and two types of fibre (glass and polyvinyl alcohol) affect the fresh and hardened properties of self-compacting concrete.</span></dd>
+            </div>
+            <div id="experience">
+              <dt>Teaching and professional experience</dt>
+              <dd><span class="role"><strong>Teaching Assistant</strong><time datetime="2024-07">July 2024 – present</time></span>
+                Department of Earthquake Engineering, IIT Roorkee
+                <span class="note">Dynamics of Soils and Structures</span></dd>
+              <dd><span class="role"><strong>Assistant Professor (Guest Teacher)</strong><time datetime="2023-07">September 2021 – July 2023</time></span>
+                University Polytechnic, Aligarh Muslim University
+                <span class="note">I taught soil mechanics and conducted laboratory classes in geotechnical engineering and hydraulics.</span></dd>
+              <dd><span class="role"><strong>Research Assistant and exchange student</strong><time datetime="2020">2019–2020</time></span>
+                Underground Constructions Laboratory, National Taiwan University of Science and Technology, Taipei
+                <span class="note">I carried out my master’s thesis research during a two-semester exchange in geotechnical engineering.</span></dd>
+              <dd><strong>Site Engineer</strong><br>Lohani Associates, India</dd>
+            </div>
+            <div id="scholarships">
+              <dt>Scholarships</dt>
+              <dd><span class="role"><strong>Erasmus exchange scholarship</strong><time datetime="2019-09">September 2019 – February 2020</time></span></dd>
+              <dd><span class="role"><strong>Diritto allo Studio (DSU) scholarship</strong><time datetime="2017-10">October 2017 – February 2020</time></span></dd>
+            </div>
+            <div id="service">
+              <dt>Academic service</dt>
+              <dd>I have reviewed manuscripts for <em>Natural Hazards Review</em>, <em>Geotechnical and Geological Engineering</em>, <em>Geomechanics and Engineering</em>, the <em>Journal of Environmental Science and Management</em> and the Geohazards and Georisks section of <em>Frontiers in Earth Science</em>.</dd>
+              <dd>At IIT Roorkee, I have served on the organising committees of the PRIME lecture series and the cognIGSance webinar series on offshore geotechnics.</dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Professional memberships</summary>
+            <p><strong>Life member</strong><br>Indian Geotechnical Society (since 2021) and Indian Society of Engineering Geology</p>
+            <p><strong>Associate member</strong><br>American Society of Civil Engineers and the Institution of Engineers (India), Civil Engineering Division (since 2021)</p>
+            <p><strong>Member</strong><br>International Association for Engineering Geology and the Environment</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="split">
