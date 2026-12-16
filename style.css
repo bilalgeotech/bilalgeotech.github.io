@@ -154,3 +154,34 @@ main .publication .kicker,main .campaigns .kicker,main .conferences .kicker{text
 .event-photo{margin:1.1rem 0 0}
 .event-photo img{display:block;width:100%;max-width:40rem;height:auto}
 .lab figure img[src*="18see"]{object-position:50% 100%}
+
+/* layout revision, December 2026 */
+[hidden]{display:none!important}
+.identity{display:flex;align-items:center;gap:clamp(1rem,2vw,1.6rem)}
+.headshot{width:clamp(5.2rem,7.5vw,7.5rem);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;flex:none;background:#e1ecea}
+.hero .bio{margin-bottom:1rem}
+.availability{margin:0 0 1.7rem;font-size:1rem;line-height:1.55;max-width:34rem}
+.availability strong{color:var(--teal)}
+.methods-intro{margin:1.25rem 0 0;max-width:72ch}
+.method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,5vw,5rem);margin-top:1.8rem}
+.method-grid article{border-top:1px solid var(--line);padding:1.5rem 0 1.7rem}
+.method-grid h3{font-size:clamp(1.3rem,1.6vw,1.55rem);margin-bottom:.55rem}
+.method-grid p{max-width:62ch;text-wrap:pretty}
+.method-grid .tools{margin-top:.7rem;font-size:.92rem;line-height:1.55;color:#5b6f77}
+.method-grid .earlier-methods{grid-column:1/-1}
+.more{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.1rem}
+.more summary{cursor:pointer;font-size:1.08rem;font-weight:700;color:var(--teal);padding-block:.45rem}
+.more summary:focus-visible{outline:3px solid #c37828;outline-offset:4px}
+.earlier-work .publication.other:first-of-type{border-top:0;margin-top:.4rem;padding-top:.6rem}
+.footer-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.1rem;font-size:.98rem}
+@media(max-width:760px){
+  .identity .headshot{width:4.6rem}
+  .questions article{display:grid;grid-template-columns:8rem minmax(0,1fr);column-gap:1rem;align-items:start}
+  .questions figure{grid-row:1/3;margin:0}
+  .questions figure img{aspect-ratio:1;object-fit:cover}
+  .questions figcaption{display:none}
+  .questions h3{font-size:1.3rem}
+  .questions p{margin-top:.35rem}
+  .method-grid{grid-template-columns:1fr;margin-top:1.2rem}
+  .method-grid article{padding:1.25rem 0 1.35rem}
+}

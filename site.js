@@ -26,3 +26,14 @@ window.addEventListener('scroll', highlight, {passive:true});
 window.addEventListener('hashchange', highlight);
 window.addEventListener('resize', () => {showMenu(false); highlight()});
 highlight();
+// Show the CV links only once assets/cv.pdf has been uploaded.
+document.querySelectorAll('a.needs-file').forEach(link => {
+  fetch(link.getAttribute('href'), {method: 'HEAD'}).then(r => {if (r.ok) link.hidden = false}).catch(() => {});
+});
+// Open a collapsed section when a jump link points to it.
+function openTarget() {
+  const target = location.hash && document.querySelector(location.hash);
+  if (target && target.tagName === 'DETAILS') target.open = true;
+}
+window.addEventListener('hashchange', openTarget);
+openTarget();
