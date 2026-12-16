@@ -135,3 +135,19 @@ address{font-style:normal;line-height:1.85}
 .lab h3{margin:1.3rem 0 .7rem}
 .lab figcaption>a:last-child{display:inline-block;margin-top:.65rem;font-size:.9rem}
 @media(max-width:760px){.lab-photos{grid-template-columns:1fr}.lab figure img{aspect-ratio:auto}}
+
+/* field photographs */
+.hero{display:block;min-height:0;overflow:visible}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,4.5vw,5rem);align-items:center;padding:clamp(2.6rem,4.5vw,4.8rem) 0}
+.hero .intro{padding:0}
+.hero .bio{max-width:34rem}
+.hero-photo{margin:0}
+.hero-photo img{display:block;width:100%;height:auto;border-radius:2px}
+figcaption{font-size:.86rem;line-height:1.45;color:#5b6f77;margin-top:.55rem}
+.questions figure{margin:0 0 1.15rem}
+.questions figure img{display:block;margin:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.campaigns img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 1.1rem}
+.questions{gap:clamp(1.6rem,3.5vw,3.8rem)}
+.questions article,.questions article+article{padding:0;border:0}
+main .publication .kicker,main .campaigns .kicker,main .conferences .kicker{text-transform:none;letter-spacing:0;font-size:.95rem}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}.hero .bio{max-width:40rem}}
