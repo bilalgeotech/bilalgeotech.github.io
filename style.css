@@ -186,3 +186,5 @@ main .publication .kicker,main .campaigns .kicker,main .conferences .kicker{text
   .method-grid article{padding:1.25rem 0 1.35rem}
 }
 .headshot{border:1px solid var(--line)}
+.headshot{aspect-ratio:405/484;border-radius:6px;object-fit:contain;width:clamp(5.4rem,8vw,8rem)}
+@media(max-width:760px){.identity .headshot{width:5rem}}
