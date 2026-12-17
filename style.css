@@ -166,8 +166,8 @@ dialog .pager{display:flex;justify-content:center;margin:.3rem auto 0}
 /* Research */
 .row{display:grid;grid-template-columns:31% minmax(0,1fr);gap:clamp(1.2rem,2.2vw,1.8rem);align-items:start}
 .row img{aspect-ratio:1.18}
-.project:first-of-type,.papers:first-of-type,.history dl>div:first-child{margin-top:0}
-.project:first-of-type img{object-position:80% 82%}
+#flume,.papers:first-of-type,.history dl>div:first-child{margin-top:0}
+#flume img{object-position:80% 82%}
 .project h2{font-size:clamp(1.38rem,2.1vw,1.72rem)}
 .block{margin-top:2.15rem}
 .questions>div{display:grid;grid-template-columns:30% 1fr;gap:1rem;margin-top:1.25rem}
@@ -211,7 +211,7 @@ address{font-style:normal;color:var(--soft);margin-top:.65rem}
 .copyright{font-size:.82rem;color:var(--soft);margin-top:1.15rem}
 .back{white-space:nowrap}
 
-@media(max-width:1020px){
+@media(max-width:1120px){
   .layout{width:92%;gap:3.4vw}
   .actions,.networks{column-gap:.86rem}
   .actions .primary{padding:.49rem .75rem}
@@ -261,7 +261,7 @@ address{font-style:normal;color:var(--soft);margin-top:.65rem}
 @media(max-width:520px){
   .row{grid-template-columns:1fr;gap:1rem}
   .row img{aspect-ratio:1.8}
-  .project:first-of-type img{object-position:50% 100%}
+  #flume img{object-position:50% 100%}
   .profiles,.actions,.networks{column-gap:3.9vw}
   .actions .primary{padding:.45rem .78rem}
   .profiles a{font-size:.89rem}
