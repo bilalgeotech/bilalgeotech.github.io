@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, security/portfolio-2026-12-18]
+    branches: [main, 'security/**']
   schedule:
     - cron: '21 4 * * 1'
   workflow_dispatch:
@@ -24,5 +24,7 @@ jobs:
       - name: Check files, links, privacy and browser policies
         run: node .github/check-site.mjs
       - name: Check external destinations
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: >-
+          github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/security/'))
         run: node .github/check-site.mjs --links
