@@ -1,0 +1,60 @@
+name: Verify portfolio recovery
+on:
+  push:
+    branches: [backup/verified-2026-12-18]
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Read the protected snapshot
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: 390bd63571caa075a66fa28c0a6052728d66d485
+          persist-credentials: false
+      - name: Build and restore a standalone ZIP and compare all tracked files
+        run: |
+          set -eu
+          git archive --format=zip --prefix=portfolio/ -o "$RUNNER_TEMP/Mohammad-Bilal-Portfolio-2026-12-18.zip" HEAD
+          python3 - <<'PY'
+          import hashlib, os, pathlib, subprocess, zipfile
+          root = pathlib.Path(os.environ["RUNNER_TEMP"])
+          archive = root / 'Mohammad-Bilal-Portfolio-2026-12-18.zip'
+          listed = set(subprocess.check_output(['git','ls-files','-z']).decode().strip('\0').split('\0'))
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              assert {i.filename for i in z.infolist() if not i.is_dir()} == {'portfolio/'+p for p in listed}
+              z.extractall(root / 'restore')
+          for path in listed:
+              assert (root/'restore'/'portfolio'/path).read_bytes() == pathlib.Path(path).read_bytes(), path
+          print('Restored and verified',len(listed),'files.')
+          print('SHA-256',hashlib.sha256(archive.read_bytes()).hexdigest())
+          PY
+          cd "$RUNNER_TEMP/restore/portfolio"
+          git init -q
+          git add -f -- .
+          node .github/check-site.mjs --staged
+      - name: Save the verified ZIP
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: ${{ runner.temp }}/Mohammad-Bilal-Portfolio-2026-12-18.zip
+          archive: false
+          if-no-files-found: error
+          retention-days: 90
+      - name: Verify published pages and browser resources against the release
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, pathlib, urllib.request
+          def verify(path):
+              address = 'https://bilalgeotech.github.io/' + path.removesuffix('index.html')
+              with urllib.request.urlopen(address, timeout=20) as response:
+                  assert response.status == 200 and response.geturl() == address, path
+                  data = response.read()
+              assert data == pathlib.Path(path.split('?')[0]).read_bytes(), path
+              print('Live copy matched',path)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              list(pool.map(verify,['index.html','research/index.html','background/index.html','publications/index.html','robots.txt','style.css?v=5','site.js?v=4','assets/cv.pdf']))
+          PY
