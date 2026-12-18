@@ -1,0 +1,28 @@
+name: Portfolio safety
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, security/portfolio-2026-12-18]
+  schedule:
+    - cron: '21 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Portfolio checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read repository without retaining credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check files, links, privacy and browser policies
+        run: node .github/check-site.mjs
+      - name: Check external destinations
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node .github/check-site.mjs --links
